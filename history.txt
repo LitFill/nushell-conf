@@ -1,0 +1,2076 @@
+cd proyek
+ls
+ls pacman/
+cat pacman/paket-pacman.txt
+info
+view -h
+view ir ls
+view ir cat
+ls
+ls | sort-by modified
+ls | sort-by modified | reverse 
+j laskell
+zoxide baskell
+zoxide --help
+zoxide query baskell
+zoxide query hask
+zoxide query hask bash
+zoxide query hask bas
+cd haskell/baskell/
+ls
+ls *
+ls | sort-by modified | reverse 
+ls | sort-by size | reverse 
+open sample.hs
+open CHANGELOG.md
+open src/Parser.hs
+cd
+ps
+ps | where status = Running
+ps | where status = "Running"
+ps | sort-by status
+^j baskell
+^ps
+ps
+ps | where status == "Running"
+ps | where status == Running
+ps | where status == Zombie
+ps | describe 
+ls | describe
+cd -
+ls
+ls |<\n>sort-by size |<\n>reverse |<\n>first |<\n>get name |<\n>cd $in ~
+ls |<\n>sort-by size |<\n>reverse |<\n>first |<\n>get name
+ls | sort-by size | reverse | first | get name | describe
+cp -h
+mkdir -p temp
+mkdir | describe
+mkdir a | describe
+mkdir temp
+ls
+cp CHANGELOG.md temp
+tree
+erdtree
+erd
+yazi
+ls
+cp | describe
+describe -h
+ls | describe -d
+first -h
+get -h
+[1 .. 10]
+[1..10]
+range 1 10
+select -h
+ls | select name
+ls 
+ls | where type == dir
+ls | where type /= dir
+ls | where type != dir
+ls | where type != dir | select size | sum
+ls | where type != dir | select size 
+ls | where type != dir | select size | sum
+ls | where type != dir | select size | sum | describe
+ls | where type != dir | select size | sum
+help sum
+sum -h
+sum --h
+math sum
+ls | where type != dir | select size | math sum
+ls | get size | math sum
+ls | get size
+ls | get size | describe 
+ls | select size | describe 
+ls | get size | describe 
+ls | where type == file | get size
+ls | where type == file | get size | math sum
+math sum | describe
+math sum -h
+[[name size]; [litfill xl] [lit s] [fill m]]
+[[name size]; [litfill xl] [lit s] [fill m]] | where size == s
+j -
+cd -
+cd proyek/haskell/
+cd baskell/
+ll
+ls
+cp sample.hs temp
+ls temp
+size temp
+size temp/*
+size -h
+erdtree
+erd
+help commands
+help commands | where command_type == built-in
+help commands | where command_type == built-in | reject category
+help commands | where command_type == built-in | reject category command_type
+help commands | where command_type == built-in | reject category command_type | describe
+help commands | where command_type == built-in | reject category command_type | ast
+ast 'hello'
+ast 'ls | where name =~ README'
+ast -f 'ls | where name =~ README'
+help =~
+help commands | where command_type == built-in | reject category command_type | describe
+help commands | where command_type == built-in | reject category command_type 
+help commands | where command_type == built-in | reject category command_type description
+help commands | where command_type == built-in | reject category command_type description | flatten
+help commands | explore
+from url "github.com/LitFill"
+from url
+"github.com/LitFill" | from url
+"github.com/LitFill/haskell" | from url
+'bread=baguette&cheese=comt%C3%A9&meat=ham&fat=butter' | from url
+help commands | explore
+$env.config | explore
+ls *md
+open hasklul.md
+open hasklul.md | explore
+open src/Parser.hs | explore
+ls **/*
+ls **/* | where type == file
+ls **/* | where type == file | get size | math sum
+dust
+dust -i
+ls **/* | where type == file | get size | math sum
+ls **/* | where type == file | get size 
+dust -i -h
+dust -i -s
+ls **/* | where type == file | get size 
+# this shi
+glob *.hs
+glob **/*.hs
+ls Cargo.toml | get name | into glob
+'1234' | into glob
+'12344' | into glob
+ls *cabal | into glob
+'1234' | into glob | into glob
+ls *cabal | get name | into glob
+cd 
+cd temp
+nvim testing.nu
+nu testing.nu
+open testing.nu
+open testing.nu | ast
+ls
+date now
+date now | format date '%Y-%m'
+$"*(2025-08)*" | into glob
+$"2025-08" | into glob
+"2025-08" | into glob
+yazi
+nvim testing.nu
+glob **/*.hs
+cd -
+cd proyek/haskell/baskell/
+glob **/*.hs
+..(glob **/*.hs)
+...(glob **/*.hs)
+echo ...(glob **/*.hs)
+help '...'
+...q
+help operators 
+help operators | get operator
+cd -
+cd ~/temp/
+neovide testing.nu &
+bg
+fg
+job spawn
+job 
+job list
+job spawn 1
+job list | job spawn
+job unfreeze
+job spawn { neovide testing.nu }
+test | nu newdir.nu
+nu -h
+nu newdir.nu test
+nu newdir.nu 
+$_
+$env._
+nu newdir.nu 
+$env._
+$env.
+$env.EDITOR
+$env.EDITOR = neovide
+$env.EDITOR = "neovide"
+$env.EDITOR
+nu compile
+view ir newdir.nu
+view ir "newdir.nu"
+view ir 
+view ir --help
+curl -s https://api.github.com/repos/nushell/nushell/contributors | jq -c '.[] | {login,contributions}'<\n># => returns contributors to Nushell, ordered by number of contributions
+http get https://api.github.com/repos/nushell/nushell/contributors | select login contributions
+http get https://api.github.com/repos/nushell/nushell/contributors
+nu newdir.nu
+newdir
+open newdir.nu
+open newdir.nu | nu
+open newdir.nu | nu $in
+def newdir [dir_name: string] { mkdir $dir_name; cd $dir_name}
+newdir -h
+def newdir [dir_name: string] string -> Nothing { mkdir $dir_name; cd $dir_name}
+def newdir [dir_name: string]: string -> Nothing { mkdir $dir_name; cd $dir_name}
+def newdir [dir_name: string]: string -> Unit { mkdir $dir_name; cd $dir_name}
+def newdir [dir_name: string]: string -> nothing { mkdir $dir_name; cd $dir_name}
+help newdir
+source newdir.nu
+help newdir
+newdir hello
+ls
+..
+ls
+zz
+j
+cd ~/.config/alias/
+ls
+git status
+git restore
+git restore .
+git pull
+git log
+job spawn { neovide . }
+help operators
+source util.nu
+help wifi
+wifi
+execq
+source util.nu
+rgv
+source util.nu
+rgv
+source util.nu
+rgv
+source util.nu
+rgv
+source util.nu
+rgv
+empty ""
+compact ""
+"" |compact
+12 | compact
+help compact
+'' | is-empty
+'' | not-empty
+'' | is-not-empty
+[[status]; [UP] [UP]] | all {|el| $el.status == UP }
+[false true true false] | all {}
+[false true true false] | all 
+[false true true false] | all {echo}
+[false true true false] | all echo
+[false true true false] | all {id{<\n>}}
+[false true true false] | all {echo}
+source util.nu
+rgv
+source util.nu
+rgv
+source util.nu
+rgv
+source util.nu
+rgv
+[[meal size]; [arepa small] [taco '']] | is-not-empty meal size
+[[meal size]; [arepa small] [taco '']] 
+[[meal size]; [arepa small] [taco '']] | is-not-empty meal 
+"hello" | is-not-empty 
+source util.nu
+rgv
+source util.nu
+rgv
+job list
+job kill 4
+job list
+cd ~/.config/alias/
+source util.nu
+let text = "I am enclosed"; let hello = {|| echo $text}; do $hello
+do {nvim}
+source util.nu
+rgv
+['hello', 'world'] | split chars
+char --unicode 1F468 200D 1F466 200D 1F466
+char --unicode 1F468 200D 1F466 200D 
+char --unicode 1F468 200D 1F466 
+char --unicode 1F468 200D 
+char --unicode 1F468 
+char --unicode 1F468 200D 1F466 200D 1F466
+help cut
+help commands | explore
+help commands | where command_type == built-in| explore
+help bytes split
+str 
+"hello|world" | bytes split "|"
+"hello|world" | into bytes |bytes split "|"
+into
+"hello|world" | into binary |bytes split "|"
+"hello|world" | into binary |bytes split "|" | into string
+"hello|world" | into binary |bytes split "|" | first
+"hello|world" | into binary |bytes split "|" | first | get printable
+"hello|world" | into binary |bytes split "|" | first | describe
+asci
+ascii
+help commands | where command_type == built-in| explore
+help format bits
+help plit
+help aplit
+help split
+"hello|world" | split row
+"hello|world" | split row "|"
+"hello|world" | split row "|" | first
+"hello|world" | split row "|" | drop 1
+"hello|world" | split row "|" | drop 2
+[2 4 6 8] | skip 1
+"hello|world" | split row "|" | skip 1
+"hello|world" | split row "|" | get 1
+help if
+gemini
+source util.nu
+rgv
+source util.nu
+rgv
+rgv -h
+rgv alias
+gemini
+$'(ansi purple_bold)This text is a bold purple!(ansi reset)'<\n># => This text is a bold purple!
+source util.nu
+bvim alias.sh README.md util.nu
+0..10
+0..10 | lenngth
+0..10 | length
+0..10 | collect | length
+0..10 | collect 
+0..10 | into list<int>
+0..10 | into
+0..10 
+for
+for i in 0..10 { $i }
+for i in 0..10 { print $i }
+for i in 0..10 { <\n>print $i<\n>}
+[{a: 1 b: 2} {a: 2 b:4}]
+[{a: 1 b: 2} {a: 2 c:4}]
+[{a: 1 b: 2} {a: 2 c:4} {l:12 m: 34 }]
+source util.nu
+help |>
+help "|>"
+"|>" print Hello
+"|>" 12 12
+1year | describe
+1sec | describe
+help duration
+365day / 30day
+365day * 10 / 30day
+20 * 30day
+200 * 30day
+200 * 30day / 365day
+2002-04-18
+date now - 2002-04-18
+(date now) - 2002-04-18
+((date now) - 2002-04-18) / 30day
+283 * 30
+283 * 30 / 365
+2003..2024
+22 * 12
+264 + (12 - 3)
+264 + (12 - 3) + 8
+264 + (12 - 3) + 7
+2025-08-18 - (date now)
+yay
+j
+cd
+open jadwal.json
+open jadwal.json | into value 
+open jadwal.json
+open jadwal.json | get Senin
+open jadwal.json | $.Senin
+open jadwal.json | .Senin
+open jadwal.json | Senin
+open jadwal.json | get Senin.0
+open jadwal.json | get Senin.0.waktu
+open jadwal.json | get Senin.0.waktu | parse 
+open jadwal.json | get Senin.0.waktu | parse $in
+open jadwal.json | get Senin.0.waktu 
+open jadwal.json | get Senin.0.waktu | split row " - "
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":"}
+60s
+60min
+1wk
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":"}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":"} | describe
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | describe
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {|r| r.0 * 60sec}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {|r| r.0}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {|r| r}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {get 0}
+[[project, authors]; ['nu', ['Andrés', 'JT', 'Yehuda']]] | update authors {|row| $row.authors | str join ',' }
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {|r| $r}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {|r| $r * 60min}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {|r| $r.0 * 60min}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | update {|r| $r.0 * 60min}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | update 0 {|r| $r.0 * 60min}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {|r| update 0 {|h| $h * 60min}}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {|r| update 0 {|h| $h * 60min}; update 1 {|m| $m * 60sec}} 
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {|r| update 0 {|h| $h * 60min}<\n>}
+open jadwal.json | get Senin.0.waktu | split row " - " | each {split row ":" | into int} | each {|r| update 0 {|h| $h * 60min}}
+open jadwal.json
+open jadwal.json | each {get 0}
+open jadwal.json | describe
+open jadwal.json | each {}
+open jadwal.json | each {|day| $day.0}
+open jadwal.json | each {|day| $day}
+open jadwal.json | each {|day| print $day}
+open jadwal.json | each {|day| print $day} | describe
+open jadwal.json | each {|day| $day == Senin}
+open jadwal.json | each {|day| $day.Senin }
+open jadwal.json | each {|day| update Senin {get 0}}
+open jadwal.json | each {|day| update * {get 0}}
+open jadwal.json | each {|day| update (glob *) {get 0}}
+open jadwal.json | each {|day| update Sabtu {get 0}}
+open jadwal.json | each {|| update Sabtu {get 0}}
+open jadwal.json | each { update Sabtu {get 0}}
+open jadwal.json | each {|day| update $day {get 0}}
+open jadwal.json | each {|day| update $day.key {get 0}}
+open jadwal.json | transpose
+open jadwal.json | transpose Hari Jadwal
+open jadwal.json | transpose Hari Jadwal | each {|day| get 0}
+open jadwal.json | transpose Hari Jadwal | each {|day| get jadwal}
+open jadwal.json | transpose Hari Jadwal | each {|day| get Jadwal}
+open jadwal.json | transpose Hari Jadwal | each {|day|  $day.Jadwal}
+open jadwal.json | transpose Hari Jadwal | each {|day|  $day.Jadwal.0}
+open jadwal.json | transpose Hari Jadwal | each {|day|  $day.Jadwal}
+open jadwal.json | transpose Hari Jadwal | each {|day|  $day.Jadwal} | {}
+open jadwal.json |<\n>transpose hari jadwal
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {|day| $day.jadwal}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {|day| update jadwal {|j| $j.0}}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {|day| update jadwal {|j| $j.waktu}}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {|day| update jadwal {|j| $j}}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {|day| update $day.jadwal 12}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {|day| update hari 12}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {|day| update jadwal {}}
+open jadwal.json |<\n>transpose hari jadwal |<\n>describe
+open jadwal.json |<\n>transpose hari jadwal |<\n>get jadwal
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {describe}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal} |<\n>describe
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | get pelajaran}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | get waktu}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | get waktu} |<\n>describe
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | get waktu | each {split row " - "}}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - "}<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - "}<\n>} |<\n>describe
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | each {split row ":"}}<\n>} |<\n>describe
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | each {split row ":"}}<\n>} 
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | each {split row ":" | update 0 69}}<\n>} 
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | each {split row ":" | update 0 {|jam| $jam * 60min}}}<\n>} 
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | each {split row ":" | update 0 {|jam| ($jam | into int) * 60min}}}<\n>} 
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {split row ":" | <\n>      update 0 {|jam| ($jam | into int) * 60min}<\n>    }<\n>  }<\n>} 
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {split row ":" | <\n>      update 0 {|jam| ($jam | into int) * 60min} |<\n>    }<\n>  }<\n>} 
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {split row ":" | <\n>      update 0 {|jam| ($jam | into int) * 60min} |<\n>    }<\n>  }<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {split row ":" | <\n>      update 0 {|jam| ($jam | into int) * 60min} |<\n>      update 1 {|menit| ($menit | into int) * 60sec}<\n>    }<\n>  }<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {split row ":" | <\n>      update 0 {|jam| ($jam | into int) * 60min} |<\n>      update 1 {|menit| ($menit | into int) * 60sec} |<\n>      .0 + .1<\n>    }<\n>  }<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" | <\n>      update 0 {|jam| ($jam | into int) * 60min} |<\n>      update 1 {|menit| ($menit | into int) * 60sec} |<\n>      $w.0 + $w.1<\n>    }<\n>  }<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int}<\n>      update 0 {|jam| ($jam | into int) * 60min} |<\n>      update 1 {|menit| ($menit | into int) * 60sec} |<\n>      $w.0 + $w.1<\n>    }<\n>  }<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| ($jam | into int) * 60min} |<\n>      update 1 {|menit| ($menit | into int) * 60sec} |<\n>      $w.0 + $w.1<\n>    }<\n>  }<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| ($jam | into int) * 60min} |<\n>      update 1 {|menit| ($menit | into int) * 60sec} |<\n>      <\n>    }<\n>  }<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| ($jam | into int) * 60min} |<\n>      update 1 {|menit| $menit * 60sec}<\n>    }<\n>  }<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 60min} |<\n>      update 1 {|menit| $menit * 60sec}<\n><\n>    }<\n>  }<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>describe
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {}}}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {|w| $w.0 + $w.1}}}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {|w| $w.0 + $w.1}}} |<\n>each {each {|j| $j.1 - $j.0}}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {sum}} |<\n>each {each {|j| $j.1 - $j.0}}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {|w| $w.0 + $w.1}}} |<\n>each {each {|j| $j.1 - $j.0}}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {|w| $w.0 + $w.1}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {sum}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {|w| $w.0 + $w.1}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {math sum}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>transpose
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>[$in]
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>{a: $in}
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>[[hari durasi]; ...$in]
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>[[hari durasi]; $in]
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>describe
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>[[hari durasi];]
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>[[hari durasi] ...$in]
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>[[hari durasi] $in]
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>math avg 
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>math sum
+open jadwal.json |<\n>transpose hari jadwal |<\n>each {get jadwal | <\n>  get waktu | <\n>  each {split row " - " | <\n>    each {|w| split row ":" |<\n>      each {into int} |<\n>      update 0 {|jam| $jam * 1hr} |<\n>      update 1 {|menit| $menit * 1min}<\n>    }<\n>  }<\n>} |<\n>each {each {each {math sum}}} |<\n>each {each {|j| $j.1 - $j.0}} | <\n>each {math sum} |<\n>math sum | $in / 7
+..
+ls
+cd sql
+ls
+cd kamar-1aly/
+ls
+...
+cd rust/
+ls
+../third-party/
+ls
+sqlite
+sqlite3
+..
+ls
+ls js
+ls haskell/
+ls haskell/sqlnote/
+haskell/sqlnote/
+ls
+open notes.db
+open notes.db | query db 
+open notes.db | query db "select * from notes"
+open notes.db | get notes
+open notes.db | get notes.2
+open notes.db | get notes.5
+open notes.db | get notes.6
+open notes.db | get notes.6.content
+open notes.db 
+open notes.db | get sqlite_sentences
+open notes.db | get sqlite_sequence
+open notes.db | into 
+open notes.db | into sqlite
+open notes.db | into value
+open notes.db | into value | describe
+open notes.db | into value | each {print}
+cd
+cd temp
+ls
+do {neovide data.nuon}
+job spawn {neovide data.nuon}
+open data.nuon
+open data.nuon | describe 
+wifi
+sourch ~/.config/alias/util.nu
+source ~/.config/alias/util.nu
+wifi
+cd temp
+ls
+bat data.nuon
+open data.nuon
+http get https://blog.rust-lang.org/feed.xml<\n># => ╭────────────┬──────────────────╮<\n># => │ tag        │ feed             │<\n># => │ attributes │ {record 1 field} │<\n># => │ content    │ [table 18 rows]  │<\n># => ╰────────────┴──────────────────╯
+http get https://blog.rust-lang.org/feed.xml | open raw
+http get https://blog.rust-lang.org/feed.xml | open --raw
+http get https://blog.rust-lang.org/feed.xml | open 
+http get https://blog.rust-lang.org/feed.xml 
+http get https://blog.rust-lang.org/feed.xml | into value 
+http get https://blog.rust-lang.org/feed.xml | describe 
+http get https://blog.rust-lang.org/feed.xml | get content
+http get https://blog.rust-lang.org/feed.xml | get content | describe 
+let year = (<\n>    "01/22/2021" |<\n>    parse "{month}/{day}/{year}" |<\n>    get year<\n>)
+year
+let year = (<\n>    "01/22/2021" |<\n>    parse "{month}/{day}/{year}" |<\n>    get year<\n>) | year
+let year = (<\n>    "01/22/2021" |<\n>    parse "{month}/{day}/{year}" |<\n>    get year<\n>) | $year
+let year = (<\n>    "01/22/2021" |<\n>    parse "{month}/{day}/{year}" |<\n>    get year<\n>); $year
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}"
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | describe
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | describe 
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | $.hour
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | (get hour) + (get hour1)
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | ($in | get hour) + (get hour1)
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | ($in | get hour) + ($in | get hour1)
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | get hour
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | describe 
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | describe | transpose
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | transpose 
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | transpose | describe 
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | transpose | get column1
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | transpose | get column1 | update 0 {|i| i * 1hr}
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into value | transpose | get column1 | update 0 {|i| $i * 1hr}
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour1}:{minute1}" | into duration 
+"hello world" | parse "{foo} {_}"
+"08:00 - 08:50" | parse "{hour}:{minute} - {hour}:{minute}"
+"08:00 - 08:50" | parse "{}:{} - {}:{}"
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}"
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | into duration
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | into value
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | [$in.0 $in.2]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | describe 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | get column1
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose | get column1
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose | get column1 | describe
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose | get column1 | describe | into int
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose | get column1 | describe | [$in.0 $in.2]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose | get column1 | describe | [(get 0) $in.2]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose | get column1 | describe | [($in | get 0) $in.2]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose | get column1 | describe | []
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose | get column1 | describe | [0 1]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose | get column1 | describe | [$.0 $.1]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | transpose | get column1 | describe | get [$.0 $.1]
+mkdir $'((date now) + 1day | format date '%F') Report'
+ls
+ls | update name {str upcase }
+do { $env.config.table.mode = "none"; ls | table }<\n>do { $env.config.table.mode = "none"; print (ls) }
+ls
+"\u{9898}"
+"\u{1842}"
+"\u{2025}"
+"\u{2024}"
+"\u{2026}"
+"\u{2042}"
+"\u{}"
+"\u{0}"
+"\u{1}"
+"\u{64}"
+1..10 | each {$"\u{($in)}"}
+1..10 | each {into int | $"\u{($in)}"}
+1..10 | each {into int | $"\u{($in)}}"}
+1..10 | each {into int | $"\u{($in)}}}}}"}
+1..10 | each {into int | $"\u{}($in)}}}}}"}
+1..10 | each {into int | $"\u{1}($in)}}}}}"}
+1..10 | each {into int | $"\u{1}($in)"}
+1..10 | each {into int | $"\\u{($in)}"}
+1..10 | each {into int | $"\u{($in)}"}
+1..10 | each {into string | $"\u{($in)}"}
+1..10 | $in
+1..10 | $in.0
+1..10 | [$in.0]
+1..10 | [$in.0 $in.9]
+1..10 | [[$in.0 $in.9] [$in.3 $in.3]]
+1..10 | [[($in.0 + $in.0) $in.9] [$in.3 $in.3]]
+[1 2 3 4 5 6 7 8 9 0 2 3 4 5 6 7 8 9 0] | [[($in.0 + $in.0) $in.9] [$in.3 $in.3]]
+cd alias
+cd ~/.config/alias/
+job spawn {neovide .}
+source util.nu
+rgv rgv
+rgv nvim rgv
+rgv ed rgv
+rgv vim rgv
+{a: 1}
+{a: 1}.a
+source util.nu
+help rgvo
+rgvo {editor: vim}
+help rgvo
+source util.nu
+help rgv
+rgv rgv -e vim
+rgv -e nvim
+rgv -e neovide
+help rgv
+rgv -e neovide
+help source
+source
+help run-exteenal
+help run-external
+"hello" e>| 
+"hello" e>| ()
+help append
+"hello" | append 12
+"hello" | append 12 | str join " "
+a..z
+a..z | print
+'a'..'z'
+yay
+1..10 | reduce -f "" {|e,a| $a + ($e | into string) + " + "}
+help fill
+help rgv
+source
+source util.nu
+help rgv
+$'(ansi purple_bold)This text is a bold purple!(ansi reset)'
+$'(ansi yellow)This text is a (ansi red_bold)bold(ansi yellow) purple!(ansi reset)'
+$'(ansi yellow)This text is a (ansi red_bold)bold(ansi reset)(ansi yellow) purple!(ansi reset)'
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | <\n>{}
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | describe 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | describe 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | describe | into list
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | describe | into string 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | into string 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | into
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | into record 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | ...$in
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | ... $in
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | [$in]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | [...$in]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | [... $in]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | each {}
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | reduce {append}
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | reduce {append $in}
+[ 1 2 3 4 ] | reduce {|it, acc| $it + $acc }
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | reduce {|e, a| $e ++ $a}
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | reduce {|e, a| $e ++ $a}
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | [a, b, c] | enumerate 
+[a, b, c] | enumerate 
+[a, b, c] | enumerate | describe
+hoogle '(a -> a -> a) -> [a] -> a'
+1..10 | reduce {|e,a| $e * $a}
+1..10 | reduce {|e,a| $e + $a}
+1..10 | reduce {|e,a| [($e + $a) ($e * $a)] }
+1..10 | reduce {|e,a| ($e + $a) | append ($e * $a)}
+1..10 | reduce {|e,a| [$e + $a]}
+1..10 | reduce {|e,a| [($e + $a)]}
+1..10 | reduce {|e,a| [($e ++ $a)]}
+1..10 | reduce {|e,a| [($e + $a)]}
+1..10 | reduce {|e,a| [($e ++ $a)]}
+:q
+nvim testing.nu
+1..10 | reduce {|e,a| [($e + $a)]}
+1..10 | reduce {|e,a| [($e ++ $a)]}
+1..10 | reduce {|e,a| [($e + $a)]}
+1..10 | reduce {|e,a| [($e ++ $a)]}
+nvim testing.nu
+1..10 | reduce {|e,a| [($e + $a)]}
+1..10 | reduce {|e,a| [($e ++ $a)]}
+1..10 | reduce {|e,a| [($e + $a)]}
+1..10 | reduce {|e,a| [($e ++ $a)]}
+shutdown
+[1 2 3 4] | [[$in.0 $in.2] [$in.1 $in.3]]
+[1 2 3 4] | [[$in.0 $in.2] [$in.1 $in.3]] | $in.0 ++ $in.1
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | into value
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | each {into value}
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | describe
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | describe
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | $in.0
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | $in.0 | [$in.0]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | $in.0 | $in.0
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | $in.0 | get 0
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | $in.0 | describe
+[1 2 3 4] | [[$in.0 $in.2] [$in.1 $in.3]] | flatten 
+flac
+let zones = [UTC CET Europe/Moscow Asia/Yekaterinburg]<\n><\n># Show world clock for selected time zones<\n>$zones | wrap 'Zone' | upsert Time {|row| (date now | date to-timezone $row.Zone | format date '%Y.%m.%d %H:%M')}
+to nuon 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | to nuon
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | get 0 | to nuon
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v}
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v} | describe 
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v} | into value
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v} | into value | [[$in.0 $in.2] [$in.1 $in.3]]
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v} | into value | each {$in * 1min<\n>}
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v} | into value | enumerate
+"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v} | into value | enumerate | each {|e| if ($e)}
+math
+help operators | explore
+[1 2 3 4] | enumerate | each {|e| if ($e.index mod 2 == 0) }
+help if
+[1 2 3 4] | enumerate | each {|e| if ($e.index mod 2 == 0) {update $e.index {$in * 1hr}} }
+[1 2 3 4] | describe 
+[1 2 3 4] | enumerate | describe 
+[1 2 3 4] | enumerate | where ($in.index mod 2 == 0)
+[1 2 3 4] | enumerate | where ($in.index mod 2) == 0
+[1 2 3 4] | enumerate | where (index mod 2) == 0
+[1 2 3 4] | enumerate | where index
+[1 2 3 4] | enumerate | where index == 2
+[1 2 3 4] | enumerate | where index mod 2 == 0
+[1 2 3 4] | enumerate | if ($in.index mod 2 == 0) { 1 } else { 2 } 
+[1 2 3 4] | enumerate | each {if ($in.index mod 2 == 0) { 1 } else { 2 }}
+[1 2 3 4] | enumerate | each {if ($in.index mod 2 == 0) { $in } else { 2 }}
+[1 2 3 4] | enumerate | each {if ($in.index mod 2 == 0) { $in.item } else { 2 }}
+[1 2 3 4] | enumerate | each {if ($in.index mod 2 == 0) { $in.item * 20} else { 2 }}
+[1 2 3 4] | enumerate | each {if ($in.index mod 2 == 0) { $in.item * 20 } else { $in.item * 2 }}
+"08:00 - 08:50" | <\n>parse "{0}:{1} - {2}:{3}" | <\n>transpose k v | <\n>each {get v} | <\n>into value | <\n>enumerate | <\n>describe 
+"08:00 - 08:50" | <\n>parse "{0}:{1} - {2}:{3}" | <\n>transpose k v | <\n>each {get v} | <\n>into value | <\n>enumerate | <\n>describe |<\n>each {<\n>  if ($in.index mod 2 == 0) {<\n>    $in.item * 1hr<\n>  } else {<\n>    $in.item * 1min<\n>  }<\n>}
+"08:00 - 08:50" | <\n>parse "{0}:{1} - {2}:{3}" | <\n>transpose k v | <\n>each {get v} | <\n>into value | <\n>enumerate
+"08:00 - 08:50" | <\n>parse "{0}:{1} - {2}:{3}" | <\n>transpose k v | <\n>each {get v} | <\n>into value | <\n>enumerate | <\n>describe |<\n>each {<\n>  if ($in.index mod 2 == 0) {<\n>    $in.item * 1hr<\n>  } else {<\n>    $in.item * 1min<\n>  }<\n>}
+ls | inspect | get name | inspect
+[1 2 3 4] | enumerate | inspect | each {if ($in.index mod 2 == 0) { $in.item * 20 } else { $in.item * 2 }}
+[1 2 3 4] | inspect  | enumerate | inspect | each {if ($in.index mod 2 == 0) { $in.item * 20 } else { $in.item * 2 }}
+[1 2 3 4] | inspect  | enumerate | inspect | each {if (($in.index) mod 2 == 0) { $in.item * 20 } else { $in.item * 2 }}
+[1 2 3 4] | inspect  | enumerate | inspect | each {if (($in.index | inspect ) mod 2 == 0) { $in.item * 20 } else { $in.item * 2 }}
+"08:00 - 08:50" | <\n>parse "{0}:{1} - {2}:{3}" | <\n>inspect |<\n>transpose k v | <\n>inspect |<\n>each {get v} |<\n>inspect |<\n>into value |<\n>inspect |<\n>enumerate |<\n>inspect |<\n>each {<\n>  if ($in.index mod 2 == 0) {<\n>    $in.item * 1hr<\n>  } else {<\n>    $in.item * 1min<\n>  }<\n>}
+"08:00 - 08:50" | <\n>parse "{0}:{1} - {2}:{3}" | <\n>transpose k v | <\n>each {get v} | <\n>into value | <\n>enumerate |<\n>each {<\n>  if ($in.index mod 2 == 0) {<\n>    $in.item * 1hr<\n>  } else {<\n>    $in.item * 1min<\n>  }<\n>}
+echo r#""08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v} | into value | enumerate | each {if ($in.index mod 2 == 0) {$in.item * 1hr} else {$in.item * 1min}}"#r
+echo r#" "08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v} | into value | enumerate | each {if ($in.index mod 2 == 0) {$in.item * 1hr} else {$in.item * 1min}} "#r
+echo '"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v} | into value | enumerate | each {if ($in.index mod 2 == 0) {$in.item * 1hr} else {$in.item * 1min}}'
+echo '"08:00 - 08:50" | parse "{0}:{1} - {2}:{3}" | transpose k v | each {get v} | into value | enumerate | each {if ($in.index mod 2 == 0) {$in.item * 1hr} else {$in.item * 1min}}' | save ./temp/parse.nu
+cd temp
+ls
+nu parse.nu
+job spawn {neovide .}
+[1 2 3 4] | reduce {}
+job list
+help ps
+job list
+job list | get pids
+job list | get pids | get 0
+job list | get pids | get 0 | get 0
+job list | $in.pids.0.0
+ps | where pid == (job list | $in.pids.0.0)
+ps | where pid == (job list | $in.pids.0.0) | $in.name
+ps | where pid == (job list | $in.pids.0.0) | $in.0.name
+nu parse.nu
+open parse.nu
+(12, 12)
+echo (12, 12)
+{a b}
+[1 2]
+[1 2] | $in.0
+[1 2] | $in.1
+[1 2] | $in.3
+for _ in 1..10 {}
+for _ in 1..10 {print $in}
+for _ in 1..10 {print $it}
+for _ in 1..10 {print 1}
+for it in 1..10 {print $it}
+nu parse.nu
+nu parse.nu | describe
+nu parse.nu | into value
+nu parse.nu | to html 
+ls | to html
+ls | to html | save ls.html
+ls
+open ls.html
+w3m ls.html
+"08:00 - 08:50" | <\n>parse "{0}:{1} - {2}:{3}" | <\n>to html
+"08:00 - 08:50" | <\n>parse "{0}:{1} - {2}:{3}" | <\n>to html | save parse.html
+w3m parse.html
+"1 2 3 4" | parse
+"1 2 3 4" | parse "{}"
+"1 2 3 4" | parse "{a}"
+"1 2 3 4" | parse "{a} {a}"
+"1 2 3 4" | parse "{()} {a}"
+"1 2 3 4" | parse "{[]} {a}"
+"1 2 3 4" | parse "{""} {a}"
+"1 2 3 4" | parse "{a} {a} {a} {a}"
+"1 2 3 4" | parse "{a} {a} {a} {_}"
+"1 2 3 4" | parse "{a} {a} {_} {_}"
+"1 2 3 4" | parse "{_} {a} {_} {_}"
+parse "{_} {a} {_} {_}"
+'Equivalue'
+nu parse.nu 
+nu parse.nu | describe
+open parse.nu | copy
+open parse.nu | wl-copy
+wl-paste
+wl-paste | open
+"08:00 - 08:50"<\n>| parse "{h1}:{m1} - {h2}:{m2}"<\n>| transpose k v<\n>| each { get v }<\n>| into value<\n>| enumerate<\n>| each {<\n>;   if ($in.index mod 2 == 0) {<\n>;       $in.item * 1hr<\n>;   } else {<\n>;       $in.item * 1min<\n>;   }<\n>; }<\n>| describe
+"08:00 - 08:50"<\n>| parse "{h1}:{m1} - {h2}:{m2}"<\n>| transpose k v<\n>| each { get v }<\n>| into value<\n>| enumerate<\n>| each {<\n>;   if ($in.index mod 2 == 0) {<\n>;       $in.item * 1hr<\n>;   } else {<\n>;       $in.item * 1min<\n>;   }<\n>; }<\n>| inspect |<\n>
+1sec | inspect
+1sec + 1ns
+1sec + 1ns | inspect 
+plugin list
+install-info 
+plugin
+plugin add inc
+plugin add parse
+plugin add parse.nu
+plugin 
+acorn 
+acorn --hwelp
+acorn --help
+acorn --ecma2025 --help
+acorn --ecma2024 --help
+acorn --ecma2023 --help
+acorn --ecma2022 --help
+acorn --ecma2021 --help
+acorn --ecma2020 --help
+acorn --ecma2018 --help
+info acorn
+shutdown
+source ~/.config/alias/util.nu
+wifi -s 3s
+wifi -s 3sec
+sleep
+sleep 1sec
+cd ~/.config/alias/
+job spawn {neovide .}
+wifi
+source ~/.config/alias/util.nu
+wifi
+sudo dhcpd
+job spawn {neovide .}
+source ~/.config/alias/util.nu
+wifi
+"" | is-empty 
+"" | $in =~ ""
+"" | $in =~ ";o;"
+"" | $in =~ "aaa"
+let a = [1 2]; $a
+let [a b] = [1 2]; $a
+let [ab] = [1 2]; $a
+cd ~/temp/
+open parse.nu
+source parse.nu
+let data = [<\n>    [date                        temps                                   condition      ];<\n>    [2022-02-01T14:30:00+05:00,  [38.24, 38.50, 37.99, 37.98, 39.10],   'sunny'       ],<\n>    [2022-02-02T14:30:00+05:00,  [35.24, 35.94, 34.91, 35.24, 36.65],   'sunny'       ],<\n>    [2022-02-03T14:30:00+05:00,  [35.17, 36.67, 34.42, 35.76, 36.52],   'cloudy'      ],<\n>    [2022-02-04T14:30:00+05:00,  [39.24, 40.94, 39.21, 38.99, 38.80],   'rain'        ]<\n>]
+let data = [<\n>    [date                        temps                                   condition      ];<\n>    [2022-02-01T14:30:00+05:00,  [38.24, 38.50, 37.99, 37.98, 39.10],   'sunny'       ],<\n>    [2022-02-02T14:30:00+05:00,  [35.24, 35.94, 34.91, 35.24, 36.65],   'sunny'       ],<\n>    [2022-02-03T14:30:00+05:00,  [35.17, 36.67, 34.42, 35.76, 36.52],   'cloudy'      ],<\n>    [2022-02-04T14:30:00+05:00,  [39.24, 40.94, 39.21, 38.99, 38.80],   'rain'        ]<\n>]; $data
+source parse.nu
+open parse.nu | wl-copy
+"08:00 - 08:50"<\n>| parse "{h1}:{m1} - {h2}:{m2}"<\n>| transpose k v<\n>| each { get v }<\n>| into value<\n>| enumerate<\n>| each {<\n>;   if ($in.index mod 2 == 0) {<\n>;       $in.item * 1hr<\n>;   } else {<\n>;       $in.item * 1min<\n>;   }<\n>; }<\n>| [$in.0 $in.1]
+"08:00 - 08:50"<\n>| parse "{h1}:{m1} - {h2}:{m2}"<\n>| transpose k v<\n>| each { get v }<\n>| into value<\n>| enumerate<\n>| each {<\n>;   if ($in.index mod 2 == 0) {<\n>;       $in.item * 1hr<\n>;   } else {<\n>;       $in.item * 1min<\n>;   }<\n>; }<\n>| [$in.0 + $in.1]
+"08:00 - 08:50"<\n>| parse "{h1}:{m1} - {h2}:{m2}"<\n>| transpose k v<\n>| each { get v }<\n>| into value<\n>| enumerate<\n>| each {<\n>;   if ($in.index mod 2 == 0) {<\n>;       $in.item * 1hr<\n>;   } else {<\n>;       $in.item * 1min<\n>;   }<\n>; }<\n>| [($in.0 + $in.1)]
+"08:00 - 08:50"<\n>| parse "{h1}:{m1} - {h2}:{m2}"<\n>| transpose k v<\n>| each { get v }<\n>| into value<\n>| enumerate<\n>| each {<\n>;   if ($in.index mod 2 == 0) {<\n>;       $in.item * 1hr<\n>;   } else {<\n>;       $in.item * 1min<\n>;   }<\n>; }<\n>| ($in.3 + $in.4) - ($in.0 + $in.1)
+"08:00 - 08:50"<\n>| parse "{h1}:{m1} - {h2}:{m2}"<\n>| transpose k v<\n>| each { get v }<\n>| into value<\n>| enumerate<\n>| each {<\n>;   if ($in.index mod 2 == 0) {<\n>;       $in.item * 1hr<\n>;   } else {<\n>;       $in.item * 1min<\n>;   }<\n>; }<\n>| ($in.2 + $in.3) - ($in.0 + $in.1)
+job spawn {neovide .}
+source parse.nu
+ls -l
+help ls
+ls -lm
+cd ~/.config/alias/
+job spawn {neovide .}
+scope operators
+scope 
+help operators | explore
+help operators | reject description |explore
+$a =~ ""
+$fd =~ ""
+let fd = "he;;" ; $fd =~ ""
+let fd = "he;;"; $fd =~ ""
+let fd = "he;;"; $fd == ""
+(==)
+:[]{:|:}
+d[]{d|d};d
+def d []{};d
+def d []{d};d
+def d []{d}
+def d [] {}; d
+def d [] {};d
+def d [] {d};d
+def d [] {d|d};d
+def : [] {:|:};:
+shutdown
+wifi
+source ~/.config/alias/util.nu
+wifi
+http
+http options github.com
+http
+http options https://nushell.sh
+http options https://nushell.sh/blog/
+http get https://nushell.sh/blog/
+http get https://nushell.sh/blog/ | from xml
+http get https://nushell.sh/blog/ | parse "<.*html>{}"
+http get https://nushell.sh/blog/ | parse "<!doctype html>{}"
+http get https://nushell.sh/blog/ | parse "<!doctype html>{a}"
+{}
+{||}
+http get https://nushell.sh/blog/ 
+http get https://nushell.sh/blog/ | save ./temp/nu.html
+j temp
+cd temp
+ls
+btop
+yay nufetch
+open lean-toolchain | prepend '-- '
+open lean-toolchain 
+open lean-toolchain | into string
+open lean-toolchain | into string | prepend '-- '
+open lean-toolchain | into string | prepend '-- ' | str
+str
+open lean-toolchain | into string | prepend '--' | str join " "
+open lean-toolchain | into string | prepend '--' | str join " " | save
+open lean-toolchain | into string | prepend '--' | str join " " | save lean-toolchain
+open lean-toolchain | into string | prepend '--' | str join " " | save lean-toolchain1
+yazi
+elan toolchain gc
+../greetme/
+ls
+open lean-toolchain | into string | prepend '--' | str join " " | save lean-toolchain1
+yazi
+elan toolchain gc
+elan toolchain gc --delete
+elan
+elan toolchain 
+elan toolchain gc
+../../book/book/
+ll
+ls
+open lean-toolchain
+open lean-toolchain | into string | prepend '--' | str join " " | save lean-toolchain1
+yazu
+yazi
+elan toolchain gc
+elan toolchain gc --delete
+j
+cd 
+dust
+btop
+rustup
+rustup show
+rustup -h
+rustup -v show
+ll
+ls
+l
+st
+ast
+ast -f 'ls | where name =~ README'
+op
+po
+do
+do {}
+yay nufetch
+cd
+source ~/.config/alias/util.nu; wifi
+nvim .zsh_history
+$nu.configPath
+$nu.config-path
+open $nu.config-path
+config nu
+starship preset nerd-font-symbols -o ~/.config/starship.toml
+z
+cd proyek/agda/hello/
+git init
+..
+cd learn/
+git init
+gst
+git diff
+echo '\nmodule Tesing where' >> Chapter4.agda
+open Chapter4.agda
+open Chapter4.agda | lines
+append 
+append --help
+open Chapter4.agda | lines 
+open Chapter4.agda | lines | append "" | append "module Testing where"
+open Chapter4.agda | lines | append "" | append "module Testing where" | save
+open Chapter4.agda | lines | append "" | append "module Testing where" | save Chapter4.agda
+open Chapter4.agda | lines | append "" | append "module Testing where" | save -f Chapter4.agda
+git diff
+edit
+nvim Chapter4.agda
+yay; fyi -ayay YAY "Update Selesai."
+touch ~/.wezterm.lua
+nu --version
+yay nu
+yay nushell
+config nu
+open $nu.config-path
+nvim $nu.config-file
+nvim $nu.config-path
+fg
+job unfreeze
+config nu
+source $nu.config-path
+config nu
+ghcup
+cabal --version
+ghc --version
+starship 
+starship config
+cd proyek/haskell/cekaur/
+git diff
+pwd
+cd proyek/haskell/cekaur/
+../json-inference/
+..
+starship config
+cd
+cekaur
+nvim $nu.env-path
+config nu
+z
+z pro
+zi
+j
+zsh
+pay-respects
+pay-respects -h
+pay-respects nushell
+pay-respects nushell | wl-copy
+config nu
+job unfreeze
+pay-respects nushell | wl-copy
+job unfreeze
+config
+config nu --doc | nu-highlight | bat
+job unfreeze
+config nu --doc | nu-highlight | less -R
+go
+dart
+echo "hello"
+say
+(http get https://api.chucknorris.io/jokes/random).value
+env
+$env
+nvim $nu.env-path
+overlay list 
+overlay
+use
+use std/help
+help
+git log
+z pro
+ls
+z has cek
+git log
+git log --pretty="%h|%s|%aN|%aE|%aD" -n 25
+git log --pretty=%h»¦«%s»¦«%aN»¦«%aE»¦«%aD -n 5<\n># => 42f1874a»¦«Update some examples and docs (#4682)»¦«Justin Ma»¦«hustcer@outlook.com»¦«Tue, 1 Mar 2022 21:05:29 +0800<\n># => 2a89936b»¦«Move to latest stable crossterm, with fix (#4684)»¦«Sophia»¦«547158+sophiajt@users.noreply.github.com»¦«Tue, 1 Mar 2022 07:05:46 -0500<\n># => ece5e7db»¦«dataframe list command (#4681)»¦«Fernando Herrera»¦«fernando.j.herrera@gmail.com»¦«Tue, 1 Mar 2022 11:41:13 +0000<\n># => a6a96b29»¦«Add binary literals (#4680)»¦«Sophia»¦«547158+sophiajt@users.noreply.github.com»¦«Mon, 28 Feb 2022 18:31:53 -0500<\n># => e3100e6a»¦«Fix alias in `docs/sample_config/config.toml` (#4669)»¦«Luca Trevisani»¦«lucatrv@hotmail.com»¦«Mon, 28 Feb 2022 22:47:14 +0100
+git log --pretty=%h»¦«%s»¦«%aN»¦«%aE»¦«%aD -n 5
+git log --pretty=%h»¦«%s»¦«%aN»¦«%aE»¦«%aD -n 5 | lines
+git log --pretty=%h»¦«%s»¦«%aN»¦«%aE»¦«%aD -n 5 | lines | split column "»¦«"
+git log --pretty=%h»¦«%s»¦«%aN»¦«%aE»¦«%aD | lines | split column "»¦«" commit subject name email date | upsert date {|d| $d.date | into datetime} | group-by name | transpose | upsert column1 {|c| $c.column1 | length} | sort-by column1 | rename name commits | reverse | first 10
+git log --pretty=%h»¦«%s»¦«%aN»¦«%aE»¦«%aD -n 5 | lines | split column "»¦«" commit subject name email date
+z
+yay rss
+z temp
+gemini
+z
+ls
+ls -lm
+ls -l
+open .zshrc
+open .zshrc | lines
+open .zshrc | lines | grep gemini
+open .zshrc | grep gemini
+ls | grep gemini
+open .zshenv
+z has cek
+job 
+job spawn {neovide .}
+z
+starship config
+z has cek
+..
+cd -
+starship config
+pwd
+starship prompt
+starship
+starship module
+starship module --help
+starship module -l
+starship module -h
+starship module username
+starship module haskell
+z cekaur
+starship module haskell
+starship config
+config nu
+env nu
+config nu
+z cekaur
+echo "$PWD"
+echo $PWD
+echo $env.PWD
+echo $env.PWD | sed "s:$env.HOME:Home:g"
+echo $env.PWD | sed "s:/home/litfill:Home:g"
+echo $env.PWD | sed "s:/home/litfill:LitFill:g"
+z cekaur
+echo $env.PWD | sed "s:/home/litfill:LitFill:g"
+echo $env.PWD | sed "s:/home/litfill:LitFill:g" | sed "s:/: -> :g"
+echo $env.PWD | sed "s:/home/litfill:LitFill\:\::g" | sed "s:/: -> :g"
+echo $env.PWD | sed "s:/home/litfill:LitFill:g" | sed "s:/: -> :g"
+echo $env.PWD | sed "s:/home/litfill:LitFill:g" | sed "s:/: -> :g" | sed "s:^ -> ::"
+echo $env.PWD | sed "s:/home/litfill:LitFill:g" | sed "s:/: -> :g" | sed "s:^ -> ::" | sed "s: -> $::"
+echo 'echo $env.PWD | sed "s:/home/litfill:LitFill:g" | sed "s:/: -> :g" | sed "s:^ -> ::" | sed "s: -> $::"'
+echo 'echo $env.PWD | sed "s:/home/litfill:LitFill:g" | sed "s:/: -> :g" | sed "s:^ -> ::" | sed "s: -> $::"' | wl-copy
+z
+$env.HOME
+test
+test $env.PWD != $env.HOME
+echo (test $env.PWD != $env.HOME)
+test
+tldr test
+test $env.PWD != $env.HOME
+echo $?
+(test $env.PWD != $env.HOME) + 1
+(test $env.PWD != $env.HOME) + 12121
+0 + 1
+1 + 0
+1 + (test $env.PWD != $env.HOME)
+z cekaur
+z
+z cekaur
+starship config
+config nu
+yay; fyi -ayay YAY "Update Selesai."
+z agda lea
+gst
+git status
+job spawn {neovide .}
+gemini
+pnpm
+zsh
+wl-paste
+pnpm i -g @google/gemini-cli@latest; fyi -apnpm "Update Gemini" "Selesai"
+pnpm setup
+source (config env)
+source $env.env
+source /home/litfill/.config/nushell/env.nu
+pnpm i -g @google/gemini-cli@latest; fyi -apnpm "Update Gemini" "Selesai"
+pnpm self-update; fyi -apnpm "Update PNPM" "Update Selesai."
+gemini
+agda Chapter4.agda
+open Chapter4.agda | wl-copy
+j nvim
+z nvim
+git diff
+git status
+z temp
+z
+z temp
+nvim skips.cpp
+job list
+job list | get 0
+job list | get 0.id
+job list | get 0.id | job kill
+job list | get 0.id | job kill $in
+job spawn {neovide .}
+z agda lea
+job spawn {neovide .}
+z agda lea
+job spawn {neovide .}
+touch ~/.wezterm.lua
+open Chapter5.agda | wl-copy
+hx
+helix
+job list
+starship config
+job list
+job unfreeze 2
+yay; fyi -ayay YAY "Update Selesai."
+touch ~/.wezterm.lua
+:[]{:|:}
+ll
+all
+./temp/cek_update.sh
+z agda lea
+job unfreeze 2
+job spawn {neovide .}
+touch ~/.wezterm.lua
+niri actioan
+niri
+niri --help
+niri msg --help
+z conf
+touch ~/.wezterm.lua
+gemini
+pnpm i -g @google/gemini-cli@latest; fyi -apnpm "Update Gemini" "Selesai"
+wezterm cli --help
+showkey
+xev
+wev --help
+wev
+gemini
+z -
+rg Reflexive
+touch ~/.wezterm.lua
+nvim Chapter1.agda
+gemini
+z screenshot
+z
+z Gambar
+ls
+gemini
+ls Wallpapers/
+ls Wallpapers | sort-by size
+ls Wallpapers | sort-by size | get 0
+gemini
+cp Wallpapers/ojou-and-kagunana.jpg ./test.jpg
+ls
+gemini
+nvim onihime.lua
+cp onihime.lua ~/.config/nvim/lua
+rm *lua
+ls
+z nvim lua
+..
+mkdir lua/colors
+ls lua
+mv lua/onihime.lua lua/colors/
+ls lua/colors/
+nvim lua/config/init.lua
+z
+ls | find "wezterm"
+ls | find "*wezterm*"
+ls
+ls .wezterm.lua
+nvim .wezterm.lua
+gemini
+z conf
+z nvim
+touch ~/.wezterm.lua
+gemini
+matugen
+nvim lua/config/init.lua
+touch ~/.wezterm.lua
+nvim lua/config/init.lua
+nvim lua/plugins/init.lua
+gemini
+nvim lua/config/init.lua
+touch ~/.wezterm.lua
+nvim lua/config/init.lua
+z -
+z agda lea
+job spawn {neovide .}
+qs -c noctalia-shell ipc
+qs -c noctalia-shell ipc notification open
+niri msg -j outputs
+niri msg -j outputs | from json
+tldr matugen
+tldr --update
+tldr matugen
+cekaur -j
+cekaur -j | from json
+cekaur -j -v | from json
+cekaur -j | from json
+cekaur -j | from json | .status
+cekaur -j | from json | get .status
+cekaur -j | from json | get status
+matugen --help
+matugen -j
+matugen -j hex
+matugen color 
+matugen color hex
+matugen color hex FF0000
+matugen color hex FF0000 -j hex
+matugen color hex FF0000 -j hex | from json
+matugen color hex FF0000 -j hex | nvim
+open ~/.config/noctalia/colors.json
+yay pywalfox
+ll
+ls
+filter
+where
+ls where
+ls | where name
+ls | where name =~ "agda"
+ls | where type == file | sort-by name --natural | enumerate | where {|e| $e.item.name !~ $'^($e.index + 1)' } | get item
+ls | where name !~ "agda"
+ls | where name !~ "agdai"
+ls | where name !~ "agdai" | length
+pywalfox
+pywalfox install
+chmod +x /usr/lib/python3.13/site-packages/pywalfox/bin/main.sh
+z
+ls .cache
+mkdir .cache/wal
+cp .config/noctalia/colors.json .cache/wal/
+matugen image Gambar/Wallpapers/ojou-loading-screen-old.png -j hex
+matugen image Gambar/Wallpapers/ojou-loading-screen-old.png -j hex | from json
+matugen image Gambar/Wallpapers/ojou-loading-screen-old.png -j hex | from json | to json
+matugen image Gambar/Wallpapers/ojou-loading-screen-old.png -j hex | from json | to json | save -f .cache/wal/colors.json
+pywalfox --help
+pywalfox --help install
+pywalfox start --help
+pywalfox start
+pywalfox
+pywalfox start -p
+pywalfox start -p --verbose
+gemini
+pywalfox update
+sudo chmod +x /usr/lib/python3.13/site-packages/pywalfox/bin/main.sh
+pywalfox install
+pywalfox start
+yay pywal
+z unduhan
+ls
+open zen-mods-export.json
+yay; fyi -ayay YAY "Update Selesai."
+touch ~/.wezterm.lua
+j agda lea
+z agda lea
+job spawn {neovide .}
+z conf
+z agda lea
+job spawn {neovide .}
+fzf
+fzf | job spawn {neovide $in}
+fzf 
+fzf | $in + "i"
+"fzf | job spawn {neovide $in}"
+"fzf | job spawn {neovide $in}" | wl-copy
+gemini
+gemni -p "why is this not work in nushell: fzf | job spawn {neovide $in}"
+gemini -p "why is this not work in nushell: fzf | job spawn {neovide $in}"
+fzf | do {|fpath| job spawn {neovide $fpath}}
+z agda lea
+fzf | do {|fpath| job spawn {neovide $fpath}}
+fzf | do { |fpath| job spawn { neovide $fpath } }
+fzf | parse
+fzf | parse "*"
+j agda lea
+fzf | parse "*"
+z agda lea
+fzf | parse "*"
+fzf | parse "{}"
+fzf | parse "{a}"
+fzf | parse "{a}" | describe
+fzf | parse "{a}" | get a.0 describe
+fzf | parse "{a}" | get a.0 | describe
+fzf | parse "{a}" | get a.0 
+fzf | parse "{a}" | get a.0 | do {|fpath| job spawn {neovide $fpath}}
+fzf | parse "{a}" | get a.0 | do {job spawn {neovide $in}}
+fzf | parse "{a}" | get a.0 | job spawn {neovide $in}
+fzf | do { |fpath| job spawn { neovide $fpath } }
+fzf | each { |fpath| job spawn { neovide $fpath } }
+fzf | each { echo $in }
+fzf | each { |fpath| job spawn { neovide $fpath } }
+fzf | each { echo $in }
+temp/cek_update.sh
+matrix
+math --help
+temp/cek_update.sh
+yay; fyi -ayay YAY "Update Selesai."
+z agda lean
+z agda
+z lea
+ls | where name !~ "agdai"
+ls | where name !~ "agdai" | do {}
+ls | where name !~ "agdai" | do {|fpaths| get (length $fpaths)}
+ls | where name !~ "agdai" | length
+let fs = ls | where name !~ "agdai"| length; ls | where name =~ fs
+let fs = ls | where name !~ "agdai"| length; fs
+let fs = ls | where name !~ "agdai"| length; $fs
+let fs = ls | where name !~ "agdai"| length; ls | where name =~ "$fs"
+let fs = ls | where name !~ "agdai"| length; "$fs"
+let fs = ls | where name !~ "agdai"| length; $fs
+let fs = ls | where name !~ "agdai"| length; ls | where name =~ $fs
+let fs = ls | where name !~ "agdai"| length; ls | where name =~ "($fs)"
+let fs = ls | where name !~ "agdai"| length; ls | where name =~ "{$fs}"
+5 | into string --decimals 3
+let fs = ls | where name !~ "agdai"| length; ls | where name =~ (into string $fs)
+let fs = ls | where name !~ "agdai"| length; ls | where name =~ ($fs | into string)
+ls | where name !~ "agdai"
+ls | where name !~ "agdai" | reverse
+ls | where name !~ "agdai" | reverse | get 0
+ls | where name !~ "agdai" | reverse | get 0.name
+ls | where name !~ "agdai" | reverse | get 0.name | job spawn {neovide $in}
+ls | where name !~ "agdai" | reverse | get 0.name | describe 
+let f = ls | where name !~ "agdai" | reverse | get 0.name; job spawn {neovide $f}
+niri msg --help
+niri msg action --help 
+cat Chapter*.agda
+open Chapter*.agda
+ls | get size
+ls | get size | math sum
+ls | where name =~ agdai | get size | math sum
+ls
+ls | sort-by size | reverse
+open Chapter1.agda | lines | length
+open Chapter4.agda | lines | length
+open Chapter3.agda | lines | length
+touch ~/.wezterm.lua
+j agda lea
+z agda lea
+ls | where name !~ "agdai" | reverse | get 0.name | job spawn {neovide $in}
+let fs = ls | where name !~ "agdai"| length; ls | where name =~ ($fs | into string)
+ls | where name !~ "agdai" | reverse | get 0.name 
+ls | where name !~ "agdai" | reverse | get 0.name | describe 
+let fs = ls | where name !~ "agdai" | length; ls | where name =~ ($fs | into string) | where name !~ "agdai"
+let fs = ls | where name !~ "agdai" | length; ls | where name =~ ($fs | into string) | where name !~ "agdai" | get name | job spawn {neovide $in}
+let fs = ls | where name !~ "agdai" | length; ls | where name =~ ($fs | into string) | where name !~ "agdai" | get name 
+let fs = ls | where name !~ "agdai" | length; ls | where name =~ ($fs | into string) | where name !~ "agdai" | get name.0
+let fs = ls | where name !~ "agdai" | length; ls | where name =~ ($fs | into string) | where name !~ "agdai" | get name.0 | job spawn {neovide $in}
+let fs = ls | where name !~ "agdai" | length; let thefile = ls | where name =~ ($fs | into string) | where name !~ "agdai" | get name.0; job spawn {neovide $thefile}
+gemini
+job list
+job list | get 0.id | job kill $in
+let fs = ls | where name !~ "agdai" | length; let thefile = ls | where name =~ ($fs | into string) | where name !~ "agdai" | get name.0; job spawn {neovide $thefile}
+ls
+let fs = ls | where name !~ "agdai" | length; let thefile = ls | where name =~ ($fs | into string) | where name !~ "agdai" | get name.0; job spawn {neovide $thefile}
+rm Chapter6.lean
+let fs = ls | where name !~ "agdai" | length; let thefile = ls | where name =~ ($fs | into string) | where name !~ "agdai" | get name.0; job spawn {neovide $thefile}
+nvim Chapter6.agda
+touch ~/.wezterm.lua
+btop
+reboot
+open temp/cek_update.sh
+j temp
+z temp
+gemini
+open cek_update.nu
+open cek_update.nu | nu-highlight 
+checkupdates
+checkupdates | length
+checkupdates | lines | length
+try
+try --help
+1 / 0
+try {1 / 0}
+try {1 / 0} catch {}
+try {1 / 0} catch {get .json}
+try {1 / 0} catch {get json}
+try {1 / 0} catch {get json} | from json
+try {1 / 0} catch {get json} | from json | describe 
+open cek_update.nu | nu-highlight 
+yay -Qua
+yay -Qua | length
+source cek_update.nu
+yay -Qua | lines | length
+nvim cek_update.nu
+source cek_update.nu
+yay; fyi -ayay YAY "Update Selesai."
+touch ~/.wezterm.lua
+yay; fyi -ayay YAY "Update Selesai."
+killall dunst
+fyi -afyi Test "Testing the notification."
+btop
+nvim
+j agda lea
+config nu
+j
+source nu
+source $nu.config-path
+j
+j agda lea
+ls
+ls | get 12.name
+job spawn { neovide (ls | get 12.name)}
+rg '*-ident'
+rg '\*-ident'
+btop
+job spawn { neovide (ls | get 12.name)}
+job unfreeze 2
+:d
+btop
+yay; fyi -ayay YAY "Update Selesai."
+cabal update; fyi -acabal "Cabal Update" "Cabal updated."
+j agda lea
+z agda lea
+zoxide query hask bas
+gemini
+yay; fyi -ayay YAY "Update Selesai."
+z agda lea
+gemini
+agda Chapter7.agda
+gemini
+rg IsPreorder
+gemini
+job list
+killall neovide
+job spawn { neovide (fzf)}
+job list
+job spawn { neovide (ls | fzf)}
+job list
+fzf | neovide
+fzf | neovide $in
+job spawn {fzf | neovide $in}
+fzf | job spawn {neovide $in}
+fzf | describe 
+echo "helllo" | describe
+fzf | into string
+fzf | into string | describe
+fzf | into string | job spawn {nvim $in}
+fzf | each { |file_path| job spawn { ^neovide $file_path } }
+job lsit
+job list
+job list | to json
+job list | to json | from json
+job list | to json | jq
+alias 
+fzf | each { |file_path|<\n>    # Sanitasi: Hapus karakter Null Terminator (\u{0}) yang tidak diinginkan<\n>    let clean_path = ($file_path | str replace "\u{0}" "");<\n><\n>    # Jalankan Neovide dengan jalur file yang sudah bersih<\n>    job spawn { ^neovide $clean_path }<\n>}
+fzf | each { |file_path|<\n>    # Lakukan sanitasi menggunakan 'tr' eksternal pada string input<\n>    let clean_path = ($file_path | into string | ^tr -d '\0' | str trim);<\n><\n>    # Jalankan Neovide dengan jalur file yang sudah bersih<\n>    job spawn { ^neovide $clean_path }<\n>}
+fzf --help
+fzf --help | bat
+fzf --man
+fzf --man | bat
+fzf --man | less
+fzf --man | man
+fzf --no-print0 | each { |file_path| nvim $file_path }
+fzf --no-print0 | each { |file_path| ^echo $file_path }
+^echo hello
+^echo $in
+^echo hello | ^echo $in
+^fzf | ^echo $in
+^fzf | open
+^fzf | open $in
+man fzf
+let selected_file = (<\n>    ls -R <\n>    | get name <\n>    | lines<\n>    | ^fzf<\n>    | str trim <\n>    | first<\n>);
+let selected_file = (<\n>    ^ls -R <\n>    | get name <\n>    | lines<\n>    | ^fzf<\n>    | str trim <\n>    | first<\n>);
+ls --help
+^ls --help
+let selected_file = (<\n>    ls<\n>    | get name <\n>    | lines<\n>    | ^fzf<\n>    | str trim <\n>    | first<\n>);
+let selected_file = (<\n>    ls<\n>    | get name <\n>    | lines<\n>    | ^fzf<\n>    | str trim <\n>    | first<\n>); $selected_file
+z agda lea
+let selected_file = (<\n>    ls<\n>    | get name <\n>    | lines<\n>    | ^fzf<\n>    | str trim <\n>    | first<\n>); $selected_file
+let selected_file = (<\n>    ls<\n>    | get name <\n>    | lines<\n>    | ^fzf<\n>    | str trim<\n>); $selected_file
+let selected_file = (<\n>    ls<\n>    | get name <\n>    | lines | into string<\n>    | ^fzf<\n>    | str trim<\n>); $selected_file
+$selected_file
+"hi there" | parse --regex '(?s)\A(?P<foo>.*?) (?P<bar>.*?)\z'
+$selected_file | parse --regex '(Chapter.\.agda)'
+$selected_file | parse --regex '(Chapter.\.agda)' | get 0
+$selected_file | parse --regex '(Chapter.\.agda)' | get 0.capture0
+$selected_file | parse --regex '?P<name>(Chapter.\.agda)'
+$selected_file | parse --regex '(?P<name?Chapter.\.agda)'
+$selected_file | parse --regex '(?P<name>Chapter.\.agda)'
+$selected_file | parse --regex '(?P<name>Chapter.\.agda)' | get 0.name
+let selected_file = (<\n>    ls<\n>    | get name <\n>    | lines | into string<\n>    | ^fzf<\n>    | parse --regex '(?P<name>Chapter.\.agda)' | get 0.name<\n>); $selected_file
+let selected_file = (<\n>    ls<\n>    | get name <\n>    | lines | into string<\n>    | ^fzf 'agda'<\n>    | parse --regex '(?P<name>Chapter.\.agda)' | get 0.name<\n>); $selected_file
+let selected_file = (<\n>    ls<\n>    | get name <\n>    | lines | into string<\n>    | ^fzf agda<\n>    | parse --regex '(?P<name>Chapter.\.agda)' | get 0.name<\n>); $selected_file
+let selected_file = (<\n>    ls<\n>    | get name <\n>    | lines | into string<\n>    | ^fzf<\n>    | parse --regex '(?P<name>Chapter.\.agda)' | get 0.name<\n>); $selected_file
+let selected_file = (<\n>    ls<\n>    | get name <\n>    | lines | into string<\n>    | ^fzf<\n>    | parse --regex '(?P<name>Chapter.\.agda)' | get 0.name<\n>); job spawn {neovide $selected_file}
+plugin add nu_plugin_inc
+plugin list
+inc
+plugin use inc
+inc
+inc 1
+"v1.0" | inc
+"v1.0" | inc -M
+"v1.0" | inc -m
+"v1.0" | inc --help
+"1.0.1" | inc -m
+"1.0.1" | inc -Mm
+"1.0.1" | inc -p
+"1.0.1.0" | inc -p
+plugin add gstat
+pluginviewer 
+pluginviewer | grep inc
+plugin add nu_plugin_gstat
+plugin use gstat
+gstat
+? gstat
+?
+z
+to
+tree
+erd
+z agda lea
+erd
+erd --help
+erd
+erd | fzf
+erd -h
+erd -y flat
+erd -y flat | tr 2
+erd -y flat | tr .2
+erd -y flat | to nuon
+erd -y flat | fzf | parse '{Chapter.\.agda}'
+erd -y flat | fzf | parse --regex 'Chapter.\.agda'
+asdkjalsdjkasd
+yazi
+yay broot
+broot
+br
+br .
+zsh
+yazi
+tldr yazi
+yazi
+$env
+$env.EDITOR
+$env.EDITOR = "neovide"
+yazi
+z conf
+ls
+newdir yazi
+mkdir yazi
+z yazi
+nvim yazi.toml
+echo "$HOME"
+echo "$env.HOME"
+echo "($env.HOME)"
+echo "{$env.HOME}"
+echo '$env.HOME'
+echo $env.HOME
+yay; fyi -ayay YAY "Update Selesai."
+emacs
+ls -h
+ls -a
+ls -a | where name =~ emacs
+z conf
+ls -a | where name =~ emacs
+ls -a | where name =~ doom
+git clone --depth 1 https://github.com/jamescherti/minimal-emacs.d ~/.config/minemacs
+tldr emacs
+man emacs
+emacs --init-dir ~/.config/minemacs/
+z minemacs/
+ls
+open post-init.el
+yay grip
+gemini
+git restore .
+ls
+gstat
+git status
+bat post-init.el
+git pull
+nvim -C Neogit
+which pandoc
+pandoc
+yay pandoc
+nvim -c Neogit
+ls
+ls -R
+ls -h
+ls -D
+ls -m
+open README.md
+emacs --init-dir ~/.config/minemacs/
+yay eww
+emacs --init-dir ~/.config/minemacs/ .
+agda --emacs-mode locate
+emacs --init-dir ~/.config/minemacs/ .
+agda --emacs-mode setup
+z agda lea
+ls
+erd
+emacs --init-dir ~/.config/minemacs/ Chapter7.agda
+job spawn {emacs --init-dir ~/.config/minemacs/ Chapter7.agda}
+yay; fyi -ayay YAY "Update Selesai."
+z third
+ls
+gh repo clone haskell/haskell-language-server -- --depth=1
+z haskell-language-server/
+dust
+rg unknownModuleMessage
+gstat
+git branch
+..
+z haskell
+gh repo clone haskell-language-server
+gh repo clone haskell-language-server -- --depth=1
+gh repo set-default
+z haskell-language-server/
+gh repo set-default
+ls
+ls *md
+open README.md | nu-highlight 
+open README.md 
+job spawn {neovide README.md}
+cabal update; fyi -acabal "Cabal Update" "Cabal updated."
+cabal build
+yay precommit
+pacman -S precommit
+pacman -Ss precommit
+pacman -Ss pre-commit
+sudo pacman -S pre-commit
+fyi -afyi Test sudo pacman -S pre-commit
+'fyi -afyi "Command Finished" \!!'
+'fyi -afyi "Command Finished" 'fyi -afyi "Command Finished" \!!''
+echo hello; fyi 'fyi -afyi "Command Finished" 'fyi -afyi "Command Finished" \!!
+$env
+cabal build; fyi -acabal "HLS Build" "Build Complete"
+$env | explore
+qs -c noctalia-shell ipc notification open
+qs -c noctalia-shell ipc notification open toggle
+hello
+niri
+gd
+zsh
+git diff
+alias
+alias gd = git diff
+gd
+cabal build; fyi -acabal "HLS Build" "Build Complete"
+cabal test
+job spawn {neovide README.md}
+rg unknownModuleMessage
+btop
+gd
+git diff
+yay; fyi -ayay YAY "Update Selesai."
+z haskell-language-server/
+z haskell-language-server
+ls
+nix-shell
+ls
+rg unknownModuleMessage
+rg unknownModuleMessage --vimgrep
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"<\n>}
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"}
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"} | transpose
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"} | to json
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"}
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"} | flatten
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"} | flatten | where string =~ "::"
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"} | flatten | where string =~ "::" | get 0
+cd ghcide
+ls
+..
+cd -
+open README.md 
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"} | flatten | where string =~ "::" | get 0
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"} | flatten | where string =~ "::" | get 0 | nvim $in.path
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"} | flatten | where string =~ "::" | get 0 | nvim $in.path +"$in.line"
+rg unknownModuleMessage --vimgrep | lines | each {parse "{path}:{line}:{col}:{string}"} | flatten | where string =~ "::" | get 0 | nvim $in.path + "$in.line"
+git diff
+cabal build exe:haskell-language-server
+cabal run
+config nu
+$nu.config-path
+starship config
+cabal build exe:haskell-language-server
+ls ..
+ls .. | where name =~ editor
+^ls -R
+^ls -R ..
+^ls -R .. | grep editor
+..
+ls
+ls -la
+ls -a
+ls -a | where name =~ doom
+ls -a | where name =~ editor
+ls -a | where name =~ editor | get 0.name
+ls -a | where name =~ editor | get 0.name | neovim $in
+ls -a | where name =~ editor | get 0.name | nvim $in
+z -
+yay; fyi -ayay YAY "Update Selesai."
+gemini
+z agda lea
+job spawn {emacs --init-dir ~/.config/minemacs/ Chapter7.agda}
+gemini
+job spawn {emacs --init-dir ~/.config/minemacs/ Chapter7.agda}
+~/temp/check_aur.sh
+~/temp/cek_update.nu
+~/temp/cek_update.sh
+ls
+ls | where name !~ "agdai" | reverse 
+ls | where name !~ "agdai" | reverse | get 0.name
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" 
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | describe
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | $in + 1
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 | echo "Chapter$in.agda"
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 | echo "Chapter${in}.agda"
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 | echo "Chapter{$in}.agda"
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 | echo $"Chapterin.agda"
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 | echo "Chapter${in}.agda"
+echo '!!'
+echo "!!"
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 | echo "Chapter${in}.agda"
+echo 'ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 | echo "Chapter${in}.agda"' | wl-copy
+gemini
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 | echo "Chapter($in).agda"
+ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 | echo $"Chapter($in).agda"
+let module = ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 |  $"Chapter($in)"; $module
+let module = ls | where name !~ "agdai" | reverse | get 0.name | parse "Chapter{n}.agda" | get 0.n | into int | $in + 1 |  $"Chapter($in)"; $module | save -f $"($module).agda"
+ls
+job spawn {emacs --init-dir ~/.config/minemacs/ Chapter8.agda}
+gemini
+pnpm i -g @google/gemini-cli@latest; fyi -apnpm "Update Gemini" "Selesai"
+gemini
+git diff
+git add Chapter5.agda
+git commit -m feat: Finish Chapter 5 on Modular Arithmatic
+git commit -m <\n>'feat: Finish Chapter 5 on Modular Arithmatic'
+git commit -m 'feat: Finish Chapter 5 on Modular Arithmatic'
+git add Chapter6.agda
+git commit -m 'feat: Finish Chapter 6 on Decidability'
+git add Chapter7.agda
+git commit -m 'feat: Finish Chapter 7 on Structures'
+git add Chapter8.agda
+git commit -m 'feat: Start Chapter 8 on Isomorphism'
+git push
+yay; fyi -ayay YAY "Update Selesai."
+yay walker
+yay vicinae
+z agda lea
+ls
+job spawn {emacs --init-dir ~/.config/minemacs/ Chapter8.agda}
+job spawn {emacs --init-dir ~/.config/minemacs/ }
+job spawn {emacs --init-dir ~/.config/minemacs/ Chapter8.agda}
+nvim -c Neogit
+z conf
+z minemacs/
+ls
+ls --help
+ls | get name
+ls | get name | where name =~ el
+ls | where name =~ el | get name
+job spawn {emacs --init-dir ~/.config/minemacs/ Chapter8.agda}
+git diff
+etags
+etags *
+ls
+yay; fyi -ayay YAY "Update Selesai."
+hlegder
+hledger
+hledger ui
+$env.LEDGER_FILE = ~/finance/2025.journal
+$env.LEDGER_FILE = "~/finance/2025.journal"
+hledger ui
+z finance/
+git status
+git fetch
+git status
+nvim -c Neogit
+git pull
+git diff
+ls
+fmt-journal
+./fmt-journal
+./fmt-journal 2025.journal
+./fmt-journal -o 2025.journal 2025.journal
+git diff
+nvim 2025.journal
+git diff
+nvim 2025.journal
+gemini
+pnpm i -g @google/gemini-cli@latest; fyi -apnpm "Update Gemini" "Selesai"
+gemini
+hledger bal
+config env
+ls
+config env
+ls 2025.journal
+basename 2025.journal
+dirname 2025.journal
+pwd
+source $nu.config-path
+hledger bal
+hledger bal assets
+hledger bal exp
+ping 8.8.8.8
+z finance/
+nvim 2025.journal
+fmt-journal 2025.journal
+./fmt-journal 2025.journal
+hledger web
+./fmt-journal 2025.journal.merged
+gemini
+nvim 2025.journal
+rm *py
+ls
+ls docs
+./laporan.sh
+ls
+git restore .
+ls
+git status
+git reset -fdx
+yay; fyi -ayay YAY "Update Selesai."
+z conf min
+gemini
+job spawn {emacs --init-dir ~/.config/minemacs/ .}
+git status
+git fetch
+git status
+git pull
+touch ~/.wezterm.lua
+z pro
+ls
+newdir niri
+mkdir niri
+z niri
+mkdir hooks
+z hooks/
+job spawn {neovide .}
+pwd
+$"$(pwd)/"
+basename on-wallpaper-change.sh
+$"$(pwd)/"
+let p = $"$(pwd)/"
+$"$(basename on-wallpaper-change.sh)"
+$"(basename on-wallpaper-change.sh)"
+$"(pwd)/(basename on-wallpaper-change.sh)"
+file on-wallpaper-change.sh
+path expand on-wallpaper-change.sh
+path expand .
+path expand
+echo on-wallpaper-change.sh | path expand
+on-wallpaper-change.sh | path expand
+chmod +x on-wallpaper-change.sh
+./on-wallpaper-change.sh hello
+echo on-wallpaper-change.sh | path expand | wl-copy
+open on-wallpaper-change.sh
+open on-wallpaper-change.sh | lines
+open on-wallpaper-change.sh | lines | $in.2
+open on-wallpaper-change.sh | lines | $"$in.2"
+open on-wallpaper-change.sh | lines | $"($in.2)"
+open on-wallpaper-change.sh | lines | $"($in.2);($in.3)"
+open on-wallpaper-change.sh | lines | $"($in.2); ($in.3);"
+open on-wallpaper-change.sh | lines | $"($in.3)"
+open on-wallpaper-change.sh | lines | ($in.3)
+fyi -aHooks "Wallpaper" "Changed to $(basename "$1")"
+fyi -aHooks "Wallpaper" "Changed to $(basename $1)"
+killall dunst
+fyi -aHooks "Wallpaper" "Changed to $(basename $1)"
+fyi -aHooks "Wallpaper" "Changed to $(basename "$1")"
+./on-wallpaper-change.sh hello
+fyi -h
+fyi -w Hello Test
+fyi -t 10000 Hello Test
+zsh
+fyi -Ahelp:"Show hotkey overlay" Help | wc -l && niri msg action show-hotkey-overlay<\n>
+fyi -Ahelp:"Show hotkey overlay" Help<\n>
+fyi -Ahelp:"Show hotkey overlay" Help | parse "action=help"<\n>
+fyi -Ahelp:"Show hotkey overlay" Help | parse "action={help}"<\n>
+fyi -Ahelp:"Show hotkey overlay" Help | parse "action={help}" | flatten<\n>
+gemini<\n>
+ls
+./on-wallpaper-change.sh hello
+open on-wallpaper-change.sh
+open ~/.wezterm.lua
+./on-wallpaper-change.sh hello
+open ~/.wezterm.lua
+./on-wallpaper-change.sh hello
+touch ~/.wezterm.lua
+z agda lea
+git status
+git diff
+open TAGS
+job spawn {emacs --init-dir ~/.config/minemacs/ Chapter8.agda}
+yay; fyi -ayay YAY "Update Selesai."
+touch ~/.wezterm.lua
+z finance
+git status
+rm 2025.journal.merged
+git status
+nvim 2025.journal
+hledger web
+hledger stats
+gemini
+git status
+git diff
+nvim 2025.journal
+git diff
+nvim -c Neogit
+git add laporan.sh fmt-journal
+git commit -m 'fix: dir of the laporan.sh, more robust fmt-journal'
+git diff
+git push
+nvim 2025.journal
+hledger bal lia
+hledger bal ass
+tldr ln
+git diff
+git add 2025.journal
+git commit -m 'fix(journal): change lia:utang to lia:batir'
+git push
+gemini
+git status
+git add laporan.sh 
+git commit -m 'feat(laporan): add more reports'
+git push
+git status
+git diff README.md
+git add README.md
+git commit -m 'docs: update README'
+git add laporan.sh
+git commit -m 'feat(laporan): add more reports'
+git status
+git add LICENSE
+git commit -m 'feat: add LICENSE'
+git push
+nvim docs/index.html
+git diff
+git add .
+git status
+git commit -m 'style(docs): restyle dasbor'
+git push
+nvim 2025.journal
+hledger bal ass
+./laporan.sh
+git diff
+git status
+git diff --help
+git diff -- 2025.journal
+git add 2025.journal
+git status
+git commit -m 'update: 4 nov 25'
+tail 2025.journal
+git push
+$env.config
+$env.config_path
+$env
+$env | explore
+$nu.config-path
+z conf
+z nushell/
+ls
+dust
+bat *.nu
+git init
+gh repo new
